@@ -57,7 +57,7 @@ A visual editor for sites on your own localhost. Click any element to change its
 - **[Claude Code in Action](https://verify.skilljar.com/c/ddh3samm536k)** · Anthropic &nbsp;<a href="https://verify.skilljar.com/c/ddh3samm536k"><img alt="Anthropic verified" src="https://img.shields.io/badge/Anthropic-verified-000000?style=flat-square&logo=claude&logoColor=white&labelColor=000000&color=2ea44f" align="absmiddle" /></a>
 
 
-→ **[my portfolio](https://iamsyed.vercel.app)**.
+→ **[my portfolio](https://iamsyed.vercel.app)**
 
 ---
 

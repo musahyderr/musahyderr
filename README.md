@@ -6,6 +6,23 @@
 
 **Interested in:** `AI & machine learning` · `data` · `networking` · `civil engineering`
 
+#### Open source contributions
+
+<table>
+<tr>
+<td valign="top">
+
+### [Fixit](https://github.com/Instagram/Fixit) · Meta / Instagram
+
+<sub>Pull request [#585](https://github.com/Instagram/Fixit/pull/585) · open, awaiting maintainer review</sub><br>
+Contribution to Meta’s open-source Python linter. **Added `slots=True` to the `NoNamedTuple` rule’s dataclass replacement**, with a Python 3.10+ guard so older targets aren’t given unsupported arguments; updated the rule’s tests and documentation. Addresses issue [#428](https://github.com/Instagram/Fixit/issues/428). **Full project suite: 389/389 tests passing.**
+
+<sub>Python · Static analysis · Open source</sub>
+
+</td>
+</tr>
+</table>
+
 #### Projects
 
 <table>

@@ -8,6 +8,36 @@ I build my projects with **[Claude Code](https://claude.com/claude-code)**, and 
 
 **Interested in:** `AI & machine learning` · `data` · `networking` · `civil engineering`
 
+#### 🚀 Working on
+
+<table>
+<tr>
+<td valign="top">
+
+<a href="https://github.com/musahyderr/quiet-type">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/musahyderr/quiet-type/main/brand/quiet-type-logo-on-dark.png">
+    <img src="https://raw.githubusercontent.com/musahyderr/quiet-type/main/brand/quiet-type-logo.png" alt="Quiet Type" width="100%">
+  </picture>
+</a>
+
+### [Quiet Type](https://github.com/musahyderr/quiet-type) · my main project
+
+<sub>Solo · open source (MIT) · Rust + Tauri · Windows, with Mac and Linux builds on the way</sub><br>
+**Free, offline voice typing for any app.** Hold a key, speak, and your words are typed wherever your cursor is: Gmail, Word, chat, code editors. **Nothing you say leaves your computer.** 23 free speech models across many languages, live word-by-word typing, encrypted local history, colour themes, and CI that proves the app works with the internet blocked on every push.
+
+<a href="https://github.com/musahyderr/quiet-type/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/musahyderr/quiet-type?label=release&logo=github&logoColor=white&style=flat-square&labelColor=000000&color=7c5cff" /></a>
+<a href="https://github.com/musahyderr/quiet-type/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/musahyderr/quiet-type/total?label=downloads&style=flat-square&labelColor=000000&color=2ea44f" /></a>
+<img alt="100% offline" src="https://img.shields.io/badge/100%25-offline-000000?style=flat-square&labelColor=000000&color=e3b341" />
+
+**[Download for Windows](https://github.com/musahyderr/quiet-type/releases/latest)** · [Code](https://github.com/musahyderr/quiet-type)
+
+<sub>Rust · Tauri · Speech recognition · Claude Code</sub>
+
+</td>
+</tr>
+</table>
+
 #### Open source contributions
 
 <table>

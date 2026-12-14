@@ -1,6 +1,6 @@
 ### Musa Hyder (syed · 赛义德)
 
-18, undergraduate from Hyderabad, India. with [Claude Code](https://claude.com/claude-code).
+18, undergraduate from Hyderabad, India. building with [Claude Code](https://claude.com/claude-code).
 
 #### Working on
 

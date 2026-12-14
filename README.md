@@ -23,13 +23,11 @@
 
 ### Projects
 
-| Project | What it does | |
+| Project | What it does | Language |
 | --- | --- | --- |
 | [Quiet Type](https://github.com/musahyderr/quiet-type) | Offline voice typing in any app | Rust |
 | [mainseat](https://github.com/musahyderr/mainseat) | Claude Code plugin, Opus-level results at 56% lower cost | Python |
 | [design-inside](https://github.com/musahyderr/design-inside) | Click your localhost site to edit it, saved as a git commit | JavaScript |
-| [netdoctor](https://github.com/musahyderr/netdoctor) | MCP server that lets Claude fix slow internet | Python |
-| [Compare concept](https://github.com/musahyderr/amazon-compare-concept) | A clearer laptop comparison for online shopping | JavaScript |
 | Storage `beta` | Makes a small drive feel big. Tiny files 13.5× smaller, 48,655 files rebuilt with 0 errors | Rust |
 | Quiet Type rewrite `beta` | Quiet Type rebuilt from scratch, all my own code | Rust |
 | Book library `planned` | 400+ books on Islam, free and searchable | n/a |

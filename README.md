@@ -1,7 +1,7 @@
 <h2 align="center">Hi, I'm Hyder</h2>
 
 <p align="center">
-  18, undergraduate from Hyderabad, India.  Building with claude code.
+  18, undergraduate from India.  Building with claude code.
 </p>
 
 <p align="center">

@@ -4,6 +4,8 @@
 
 **18**, an **undergraduate from India (Hyderabad)**, currently learning and understanding **Python** and **SQL**. I work across **software, networking and applied AI**, and I build small tools that do one job well.
 
+I build my projects with **[Claude Code](https://claude.com/claude-code)**, and commits made together with Claude credit it as a co-author.
+
 **Interested in:** `AI & machine learning` · `data` · `networking` · `civil engineering`
 
 #### Open source contributions

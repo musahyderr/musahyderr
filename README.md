@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Musa</h1>
 
 <p align="center">
-  18, undergraduate from Hyderabad, India. I build small, free tools that do one job well.<br>
+  18, undergraduate from Hyderabad, India.<br>
   Everything here is open source and built with <a href="https://claude.com/claude-code"><b>Claude Code</b></a>.
 </p>
 

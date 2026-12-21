@@ -11,15 +11,25 @@
 
 ---
 
-### Now
+### Now: Quiet Type
 
-- **[Quiet Type](https://quiet-type.pages.dev)**: hold a key, speak, and your words are typed in any app. Free and offline, in 32 languages. Nothing you say leaves your computer. Windows, Mac and Linux.
-- **Working privately on** Flicker, a checker for mathematical proof certificates, and a mathematical language.
-- **Lehmer's problem**: lower bounds for the Mahler measure of integer polynomials. Three preprints below.
+<a href="https://quiet-type.pages.dev"><img alt="Quiet Type" src="quiet-type-banner.png" width="100%"></a>
 
-<a href="https://quiet-type.pages.dev"><img alt="Website" src="https://img.shields.io/badge/website-quiet--type.pages.dev-30363d?style=flat-square&labelColor=0d1117"></a>
+<p>
+<a href="https://github.com/musahyderr/quiettype/releases/latest/download/QuietType-setup-x64.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/download-Windows-30363d?style=flat-square&logo=windows&logoColor=white&labelColor=0d1117"></a>
+<a href="https://quiet-type.pages.dev"><img alt="Mac and Linux" src="https://img.shields.io/badge/also_on-Mac_·_Linux-30363d?style=flat-square&labelColor=0d1117"></a>
 <a href="https://github.com/musahyderr/quiettype/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/musahyderr/quiettype?label=release&style=flat-square&labelColor=0d1117&color=30363d"></a>
 <a href="https://github.com/musahyderr/quiettype/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/musahyderr/quiettype/total?label=downloads&style=flat-square&labelColor=0d1117&color=30363d"></a>
+<a href="https://github.com/musahyderr/quiettype/blob/main/LICENSE"><img alt="Licence" src="https://img.shields.io/badge/licence-GPL--3.0-30363d?style=flat-square&labelColor=0d1117"></a>
+</p>
+
+Voice typing that never leaves your computer. Hold a key, speak, and your words appear in any app.
+32 languages, no account, no tracking, and the speech recognition runs entirely offline.
+
+### Also working on
+
+- **Lehmer's problem**: lower bounds for the Mahler measure of integer polynomials. Three preprints below.
+- **Privately:** Flicker, a checker for mathematical proof certificates, and a mathematical language.
 
 ### Research: Lehmer's problem
 

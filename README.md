@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://iamsyed.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-30363d?style=flat-square"></a>
+  <a href="https://buymeacoffee.com/hydersyed"><img alt="Buy me a coffee" src="https://img.shields.io/badge/buy_me_a-coffee-30363d?style=flat-square&logo=buymeacoffee&logoColor=white&labelColor=0d1117"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=musahyderr&label=views&color=30363d&style=flat-square">
 </p>
 

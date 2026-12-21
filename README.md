@@ -1,14 +1,11 @@
 <h2 align="center">Syed Musa Hyder</h2>
 
 <p align="center">
-  Undergraduate from India · independent researcher in number theory · building software with Claude Code
+  Undergraduate from India · independent researcher in number theory
 </p>
 
 <p align="center">
   <a href="https://iamsyed.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-30363d?style=flat-square"></a>
-  <a href="https://orcid.org/0009-0005-4038-0305"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0005--4038--0305-30363d?style=flat-square&logo=orcid&logoColor=white&labelColor=0d1117"></a>
-  <a href="https://x.com/hyderatp"><img alt="X" src="https://img.shields.io/badge/@hyderatp-30363d?style=flat-square&logo=x&logoColor=white&labelColor=0d1117"></a>
-  <a href="https://claude.com/claude-code"><img alt="Built with Claude Code" src="https://img.shields.io/badge/built_with-Claude_Code-30363d?style=flat-square&labelColor=0d1117"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=musahyderr&label=views&color=30363d&style=flat-square">
 </p>
 
@@ -57,6 +54,5 @@ Preprints, not yet peer reviewed. None of them claims to resolve Lehmer's conjec
 ![JavaScript](https://img.shields.io/badge/JavaScript-30363d?style=flat-square&logo=javascript&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-30363d?style=flat-square&logo=latex&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-30363d?style=flat-square&logo=sqlite&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-30363d?style=flat-square&logo=claude&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-30363d?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-30363d?style=flat-square&logo=githubactions&logoColor=white)

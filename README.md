@@ -1,48 +1,62 @@
-<h2 align="center">Hi, I'm Hyder</h2>
+<h2 align="center">Syed Musa Hyder</h2>
 
 <p align="center">
-  18, undergraduate from India.  Building with claude code.
+  Undergraduate from India · independent researcher in number theory · building software with Claude Code
 </p>
 
 <p align="center">
   <a href="https://iamsyed.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-30363d?style=flat-square"></a>
+  <a href="https://orcid.org/0009-0005-4038-0305"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0005--4038--0305-30363d?style=flat-square&logo=orcid&logoColor=white&labelColor=0d1117"></a>
+  <a href="https://x.com/hyderatp"><img alt="X" src="https://img.shields.io/badge/@hyderatp-30363d?style=flat-square&logo=x&logoColor=white&labelColor=0d1117"></a>
   <a href="https://claude.com/claude-code"><img alt="Built with Claude Code" src="https://img.shields.io/badge/built_with-Claude_Code-30363d?style=flat-square&labelColor=0d1117"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=musahyderr&label=views&color=30363d&style=flat-square">
 </p>
 
 ---
 
-### Working on
+### Now
 
-**[Quiet Type](https://github.com/musahyderr/quiet-type)**: hold a key, speak, and your words are typed in any app. Free, offline, nothing leaves your computer.
+- **[Quiet Type](https://quiet-type.pages.dev)**: hold a key, speak, and your words are typed in any app. Free and offline, in 32 languages. Nothing you say leaves your computer. Windows, Mac and Linux.
+- **Working privately on** Flicker, a checker for mathematical proof certificates, and a mathematical language.
+- **Lehmer's problem**: lower bounds for the Mahler measure of integer polynomials. Three preprints below.
 
-<a href="https://github.com/musahyderr/quiet-type/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/musahyderr/quiet-type?label=release&style=flat-square&labelColor=0d1117&color=30363d"></a>
-<a href="https://github.com/musahyderr/quiet-type/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/musahyderr/quiet-type/total?label=downloads&style=flat-square&labelColor=0d1117&color=30363d"></a>
-<a href="https://github.com/musahyderr/quiet-type/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/download-Windows-30363d?style=flat-square&logo=windows&logoColor=white&labelColor=0d1117"></a>
+<a href="https://quiet-type.pages.dev"><img alt="Website" src="https://img.shields.io/badge/website-quiet--type.pages.dev-30363d?style=flat-square&labelColor=0d1117"></a>
+<a href="https://github.com/musahyderr/quiettype/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/musahyderr/quiettype?label=release&style=flat-square&labelColor=0d1117&color=30363d"></a>
+<a href="https://github.com/musahyderr/quiettype/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/musahyderr/quiettype/total?label=downloads&style=flat-square&labelColor=0d1117&color=30363d"></a>
 
+### Research: Lehmer's problem
 
-### Projects
+Is there a constant c > 1 such that every integer polynomial with Mahler measure greater than 1 has measure at least c? Lehmer asked this in 1933, and it is still open. My preprints prove the bound for restricted families. Each comes with a script that checks its numerical claims.
+
+| Preprint | Result | |
+| --- | --- | --- |
+| [Mahler measure from sparse polynomial relations](https://github.com/musahyderr/lehmer-modular-rank-bounds) | Bounds when P divides a sparse polynomial, exactly or modulo q, and when its roots generate a group of rank at least 3 | [PDF](https://github.com/musahyderr/lehmer-modular-rank-bounds/blob/main/paper1.pdf) |
+| [Mahler measure bounds from sparse modular relations](https://github.com/musahyderr/mahler-sparse-modular-relations) | A general bound over prime fields, and an explicit bound for multiples with at most nine terms | [PDF](https://github.com/musahyderr/mahler-sparse-modular-relations/blob/main/paper2.pdf) |
+| [Adjusted discriminants of unions of powered conjugates](https://github.com/musahyderr/musahyderr-lehmer-powered-discriminants) | The adjusted discriminant of distinct powers of one nontorsion unit | [PDF](https://github.com/musahyderr/musahyderr-lehmer-powered-discriminants/blob/main/paper3.pdf) |
+
+Preprints, not yet peer reviewed. None of them claims to resolve Lehmer's conjecture.
+
+### Software
 
 | Project | What it does | Language |
 | --- | --- | --- |
-| [Quiet Type](https://github.com/musahyderr/quiet-type) | Offline voice typing in any app | Rust |
-| [mainseat](https://github.com/musahyderr/mainseat) | Claude Code plugin, Opus-level results at 56% lower cost | Python |
+| [Quiet Type](https://github.com/musahyderr/quiettype) | Offline voice typing in any app, 32 languages | Rust |
+| [mainseat](https://github.com/musahyderr/mainseat) | Claude Code plugin: Opus-level results at 57% lower cost | Python |
 | [design-inside](https://github.com/musahyderr/design-inside) | Click your localhost site to edit it, saved as a git commit | JavaScript |
-| Storage `beta` | Makes a small drive feel big. Tiny files 13.5× smaller, 48,655 files rebuilt with 0 errors | Rust |
-| Quiet Type rewrite `beta` | Quiet Type rebuilt from scratch, all my own code | Rust |
-| Book library `planned` | 400+ books on Islam, free and searchable | n/a |
+| Storage `private` | Makes a small drive feel big. Tiny files 13.5× smaller, 48,655 files rebuilt with 0 errors | Rust |
+| Book library `planned` | 400+ books on Islam, free and searchable | |
 
-### Contributed to
+### Open source
 
-[Fixit](https://github.com/Instagram/Fixit) (Meta / Instagram): [PR #585](https://github.com/Instagram/Fixit/pull/585), `slots=True` support for the `NoNamedTuple` rule. 389/389 tests passing.
+[Fixit](https://github.com/Instagram/Fixit) (Meta / Instagram): [PR #585](https://github.com/Instagram/Fixit/pull/585) adds `slots=True` support to the `NoNamedTuple` rule. 389/389 tests passing; in review.
 
 ### Tools
 
 ![Rust](https://img.shields.io/badge/Rust-30363d?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-30363d?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-30363d?style=flat-square&logo=javascript&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-30363d?style=flat-square&logo=latex&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-30363d?style=flat-square&logo=sqlite&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-30363d?style=flat-square&logo=tauri&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-30363d?style=flat-square&logo=claude&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-30363d?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-30363d?style=flat-square&logo=githubactions&logoColor=white)

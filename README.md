@@ -1,7 +1,7 @@
-<h2 align="center">Syed Musa Hyder</h2>
+<h2 align="center">Musa Hyder</h2>
 
 <p align="center">
-  Undergraduate from India · independent researcher in number theory
+  Independent researcher in number theory · India
 </p>
 
 <p align="center">

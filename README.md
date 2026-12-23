@@ -29,7 +29,7 @@ Voice typing that never leaves your computer. Hold a key, speak, and your words 
 
 ### Also working on
 
-- **Lehmer's problem**: lower bounds for the Mahler measure of integer polynomials. Three preprints below.
+- **Lehmer's problem**: lower bounds for the Mahler measure of integer polynomials. Four preprints below.
 - **Privately:** Flicker, a checker for mathematical proof certificates, and a mathematical language.
 
 ### Research: Lehmer's problem
@@ -38,9 +38,12 @@ Is there a constant c > 1 such that every integer polynomial with Mahler measure
 
 | Preprint | Result | |
 | --- | --- | --- |
+| **[The Mahler measure of integer polynomials with at most five terms](https://github.com/musahyderr/five-term-mahler-measure)** | **Featured.** With at most five terms, any measure above 1 is at least Lehmer's number 1.17628…, with no limit on degree or coefficient size. Lists all fifteen values up to 5/4 | [PDF](https://github.com/musahyderr/five-term-mahler-measure/blob/main/paper/five-term.pdf) |
 | [Mahler measure from sparse polynomial relations](https://github.com/musahyderr/lehmer-modular-rank-bounds) | Bounds when P divides a sparse polynomial, exactly or modulo q, and when its roots generate a group of rank at least 3 | [PDF](https://github.com/musahyderr/lehmer-modular-rank-bounds/blob/main/paper1.pdf) |
 | [Mahler measure bounds from sparse modular relations](https://github.com/musahyderr/mahler-sparse-modular-relations) | A general bound over prime fields, and an explicit bound for multiples with at most nine terms | [PDF](https://github.com/musahyderr/mahler-sparse-modular-relations/blob/main/paper2.pdf) |
 | [Adjusted discriminants of unions of powered conjugates](https://github.com/musahyderr/musahyderr-lehmer-powered-discriminants) | The adjusted discriminant of distinct powers of one nontorsion unit | [PDF](https://github.com/musahyderr/musahyderr-lehmer-powered-discriminants/blob/main/paper3.pdf) |
+
+I thank Shiwei Chen (Nanjing Tech University) for comments on an earlier outline of the five-term proof and for independently checking its original finite cases up to 1.23.
 
 Preprints, not yet peer reviewed. None of them claims to resolve Lehmer's conjecture.
 

@@ -1,7 +1,8 @@
 <h2 align="center">Musa Hyder</h2>
 
 <p align="center">
-  Independent researcher in number theory · India
+  Independent researcher in number theory · India<br>
+  AI in SQL · teaching databases to think
 </p>
 
 <p align="center">

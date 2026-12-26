@@ -1,12 +1,12 @@
 <h2 align="center">Musa Hyder</h2>
 
 <p align="center">
-  Independent researcher in number theory · India<br>
-  AI in SQL · teaching databases to think
+  Independent researcher in number theory · India
 </p>
 
 <p align="center">
   <a href="https://iamsyed.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-30363d?style=flat-square"></a>
+  <a href="https://github.com/musahyderr?tab=repositories"><img alt="Code" src="https://img.shields.io/badge/code-30363d?style=flat-square&logo=github&logoColor=white"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=musahyderr&label=views&color=30363d&style=flat-square">
   <img alt="Maths" src="https://img.shields.io/badge/maths-30363d?style=flat-square">
 </p>

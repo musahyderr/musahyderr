@@ -1,14 +1,13 @@
 <h2 align="center">Musa Hyder</h2>
 
 <p align="center">
-  Independent researcher in number theory · India
+  depth, maths
 </p>
 
 <p align="center">
   <a href="https://iamsyed.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-30363d?style=flat-square"></a>
   <a href="https://github.com/musahyderr?tab=repositories"><img alt="Code" src="https://img.shields.io/badge/code-30363d?style=flat-square&logo=github&logoColor=white"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=musahyderr&label=views&color=30363d&style=flat-square">
-  <img alt="Maths" src="https://img.shields.io/badge/maths-30363d?style=flat-square">
 </p>
 
 ---
@@ -31,7 +30,7 @@ Voice typing that never leaves your computer. Hold a key, speak, and your words 
 ### Also working on
 
 - **Lehmer's problem**: lower bounds for the Mahler measure of integer polynomials. Four preprints below.
-- **Privately:** Flicker, a checker for mathematical proof certificates, and a mathematical language.
+- ⭐ **Privately:** Flicker, a checker for mathematical proof certificates, and a mathematical language.
 
 ### Research: Lehmer's problem
 
@@ -53,12 +52,11 @@ Preprints, not yet peer reviewed. None of them claims to resolve Lehmer's conjec
 | [Quiet Type](https://github.com/musahyderr/quiettype) | Offline voice typing in any app, 32 languages | Rust |
 | [mainseat](https://github.com/musahyderr/mainseat) | Claude Code plugin: Opus-level results at 57% lower cost | Python |
 | [design-inside](https://github.com/musahyderr/design-inside) | Click your localhost site to edit it, saved as a git commit | JavaScript |
-| Storage `private` | Makes a small drive feel big. Tiny files 13.5× smaller, 48,655 files rebuilt with 0 errors | Rust |
-| Book library `planned` | 400+ books on Islam, free and searchable | |
 
-### Open source
+### Open-source pull requests
 
-[Fixit](https://github.com/Instagram/Fixit) (Meta / Instagram): [PR #585](https://github.com/Instagram/Fixit/pull/585) adds `slots=True` support to the `NoNamedTuple` rule. 389/389 tests passing; in review.
+[Instagram/Fixit #585](https://github.com/Instagram/Fixit/pull/585) · Open  
+Adds `slots=True` to the dataclasses that Fixit generates when replacing `NamedTuple` on Python 3.10 and later.
 
 ### Tools
 

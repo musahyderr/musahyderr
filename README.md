@@ -12,20 +12,9 @@
 
 ---
 
-### Now: Quiet Type
+<a href="https://quiet-type.pages.dev"><img alt="Quiet Type: your voice never leaves your computer. Free and open source." src="quiet-type-banner.png" width="100%"></a>
 
-<a href="https://quiet-type.pages.dev"><img alt="Quiet Type" src="quiet-type-banner.png" width="100%"></a>
-
-<p>
-<a href="https://github.com/musahyderr/quiettype/releases/latest/download/QuietType-setup-x64.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/download-Windows-30363d?style=flat-square&logo=windows&logoColor=white&labelColor=0d1117"></a>
-<a href="https://quiet-type.pages.dev"><img alt="Mac and Linux" src="https://img.shields.io/badge/also_on-Mac_·_Linux-30363d?style=flat-square&labelColor=0d1117"></a>
-<a href="https://github.com/musahyderr/quiettype/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/musahyderr/quiettype?label=release&style=flat-square&labelColor=0d1117&color=30363d"></a>
-<a href="https://github.com/musahyderr/quiettype/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/musahyderr/quiettype/total?label=downloads&style=flat-square&labelColor=0d1117&color=30363d"></a>
-<a href="https://github.com/musahyderr/quiettype/blob/main/LICENSE"><img alt="Licence" src="https://img.shields.io/badge/licence-GPL--3.0-30363d?style=flat-square&labelColor=0d1117"></a>
-</p>
-
-Voice typing that never leaves your computer. Hold a key, speak, and your words appear in any app.
-32 languages, no account, no tracking, and the speech recognition runs entirely offline.
+<p align="center">You talk, it types. Even when you change your mind halfway.</p>
 
 ### Also working on
 
@@ -49,7 +38,7 @@ Preprints, not yet peer reviewed. None of them claims to resolve Lehmer's conjec
 
 | Project | What it does | Language |
 | --- | --- | --- |
-| [Quiet Type](https://github.com/musahyderr/quiettype) | Offline voice typing in any app, 32 languages | Rust |
+| [Quiet Type](https://github.com/musahyderr/quiettype) | Offline voice typing in any app, 35 languages | Rust |
 | [mainseat](https://github.com/musahyderr/mainseat) | Claude Code plugin: Opus-level results at 57% lower cost | Python |
 | [design-inside](https://github.com/musahyderr/design-inside) | Click your localhost site to edit it, saved as a git commit | JavaScript |
 

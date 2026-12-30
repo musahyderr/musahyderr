@@ -25,7 +25,7 @@
 ### Also working on
 
 - **Lehmer's problem**: lower bounds for the Mahler measure of integer polynomials. Four preprints below.
-- ⭐ **Privately:** Flicker, a checker for mathematical proof certificates, and a mathematical language.
+- ⭐ **Privately:** Quod, a mathematical language (early development).
 
 ### Research: Lehmer's problem
 

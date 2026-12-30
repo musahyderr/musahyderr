@@ -25,7 +25,7 @@
 ### Also working on
 
 - **Lehmer's problem**: lower bounds for the Mahler measure of integer polynomials. Four preprints below.
-- ⭐ [Quod]:(https://github.com/musahyderr/quod), a mathematical language (early development).
+- ⭐ [Quod](https://github.com/musahyderr/quod): a mathematical language (early development).
 
 ### Research: Lehmer's problem
 
